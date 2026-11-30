@@ -9,6 +9,7 @@
 
 > [!todo] To-do
 > MISC:
+> - [ ] Windemere is the one with a different datasheet layout
 > - [ ] Replace wsOut with proper named ws’Worksheet’ when available
 > - [ ] Have a check for any claims that need seeing to, such as those that have bean paid only in a later month, but the user doesn’t check usually. So change worksheet tab colour to red or suches.
 > - [ ] Ask pharmacies up to what difference in Claim - Paid do they not care for? Easy to change this in macro. Default R15.
