@@ -39,7 +39,7 @@
 > [!NOTE] DATA SHEET:
 > - [ ] Auto transfer available queries. Make sure to delete current month's queries if there are, before transferring.
 > - [ ] Update data in MASTER table at the start of the process.
-> - [ ] 
+> - [ ] If there is a duplicate reference number in MEDIKREDIT, check if using / adding that will make it closer to fully paid.
 
 > [!NOTE] AGE SHEET:
 >  - [ ] Add age macro to function at the end of the Main macro.
