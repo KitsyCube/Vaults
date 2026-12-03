@@ -1,5 +1,3 @@
-I pull 
+Nothing lasts forever
 
-i find heaven was never truly in the sky
-but deeper, deeper, deeper
-
+to be with you from the beginning
