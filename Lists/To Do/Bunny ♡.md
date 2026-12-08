@@ -3,3 +3,6 @@
 
 Remind:
 - [ ] Make graphic design portfolio
+
+Food:
+- [ ] Bake Bunny Bun Yumeiro Patissiere pastries~
