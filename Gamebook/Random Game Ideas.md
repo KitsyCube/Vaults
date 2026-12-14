@@ -12,3 +12,4 @@
 - mages have Words of Power too, that affect the magick plane 
 - https://youtu.be/iVI7DV9NW_8?si=YoK5UuipiNF7H2rw
   Game that calculates projectiles before by speeding up another ‘instance’  of the projectile? but 3d like Portal.
+- Black Ops Zombies -esque game.
